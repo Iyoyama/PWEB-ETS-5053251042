@@ -163,7 +163,8 @@ function renderDaftar() {
   const tampil = ambilTransaksiTampil();
   daftar.innerHTML = "";
 
-  if (tampil.length === 0) {
+  if (tampil.
+     === 0) {
     daftar.innerHTML = '<li class="kosong">Belum ada transaksi.</li>';
     return;
   }
